@@ -29,4 +29,4 @@ These repositories are early-stage research code. They have been tested only on 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/md-shakhawat-hossen-57692060)
+[Google Scholar](https://scholar.google.com/citations?user=FNIfCAcAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/md-shakhawat-hossen-57692060)
